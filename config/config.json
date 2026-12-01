@@ -1,0 +1,97 @@
+{
+  "gesture_recognition": {
+    "confidence_threshold": 0.70,
+    "smoothing_frame_count": 5,
+    "pinch_threshold_ratio": 0.35,
+    "finger_extension_ratio": 1.1
+  },
+  "mouse": {
+    "cursor_smoothing": 0.65,
+    "edge_margin": 40,
+    "click_cooldown": 0.35,
+    "enable_mouse_control": true
+  },
+  "voice": {
+    "enabled": true,
+    "language": "en-IN",
+    "listen_timeout": 5,
+    "phrase_time_limit": 5,
+    "energy_threshold": 300,
+    "pause_threshold": 0.8,
+    "microphone_device_index": 1
+  },
+  "fusion": {
+    "enabled": true,
+    "gesture_confidence_threshold": 0.70
+  },
+  "context": {
+    "enabled": true,
+    "context_timeout_seconds": 30
+  },
+  "safety": {
+    "enabled": true,
+    "minimum_confidence": 0.70,
+    "require_confirmation_for_sensitive_actions": true
+  },
+  "action": {
+    "enabled": true,
+    "scroll_amount": 300,
+    "pyautogui_pause": 0.05
+  },
+  "orchestrator": {
+    "enabled": true
+  },
+  "runtime": {
+    "enabled": true,
+    "camera_index": 0,
+    "show_window": true,
+    "real_actions_enabled": false,
+    "max_fps": 30
+  },
+  "voice_activation": {
+    "enabled": true,
+    "wake_word": "hey control"
+  },
+  "multilingual": {
+    "enabled": true,
+    "language_mode": "AUTO",
+    "default_language": "en-IN",
+    "supported_languages": [
+      "en-IN",
+      "te-IN",
+      "hi-IN",
+      "kn-IN",
+      "ta-IN"
+    ],
+    "language_detection_enabled": true,
+    "minimum_language_confidence": 0.70
+  },
+  "confirmation": {
+    "enabled": true,
+    "timeout_seconds": 30,
+    "allow_multilingual": true
+  },
+  "application_control": {
+    "enabled": true,
+    "real_actions_enabled": false
+  },
+  "identity": {
+    "enabled": true,
+    "min_confidence": 0.70,
+    "session_timeout_seconds": 300,
+    "verification_timeout_seconds": 5.0,
+    "require_liveness": true,
+    "real_identity_verification_enabled": true,
+    "continuous_verification_enabled": true,
+    "continuous_verification_interval_seconds": 1.0,
+    "identity_loss_timeout_seconds": 2.0,
+    "multiple_faces_policy": "REJECT"
+  },
+  "recovery": {
+    "enabled": true,
+    "rollback_enabled": true,
+    "rollback_confirmation_required": true,
+    "max_retries": 1,
+    "checkpoint_enabled": true
+  }
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "workflow_id": "wf_c786dd95",
+    "name": "Java Macro",
+    "description": "Search for Java tutorials",
+    "normalized_trigger": "search for java tutorials",
+    "ordered_steps": [
+      {
+        "step_id": "wf_step_1",
+        "order": 1,
+        "intent": "SEARCH",
+        "sanitized_parameters": {
+          "query": "Java tutorials"
+        },
+        "dependency_information": [],
+        "expected_action_type": "ACTION"
+      }
+    ],
+    "owner_user_id": "user_owner_1",
+    "created_at": 1791011982.73137,
+    "updated_at": 1791011982.73137,
+    "successful_execution_count": 1,
+    "failed_execution_count": 0,
+    "last_execution_status": "SUCCESS",
+    "enabled": true,
+    "metadata": {}
+  }
+]
